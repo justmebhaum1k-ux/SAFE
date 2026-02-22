@@ -1,0 +1,8 @@
+{
+  "name": "SAFE – Secure Alert & Fast Emergency",
+  "description": "A clean, modern emergency response app designed to facilitate fast alerts, hazard reporting, and medical info access.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
